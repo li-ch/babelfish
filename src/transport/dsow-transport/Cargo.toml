@@ -1,0 +1,13 @@
+[package]
+name = "dsow-transport"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "Apache-2.0"
+description = "BabelFish gateway transport: decoupled stream-per-object QUIC relay over quinn with P0/P1/P2 stream classes, PlaybackAck/barge-in datagrams, and application-level stall gating."
+publish = false
+
+[dependencies]
+tokio = { version = "1.43", features = ["rt-multi-thread", "macros", "time", "sync", "io-util", "net"] }
+quinn = { version = "0.11", default-features = false, features = ["runtime-tokio", "rustls-ring"] }
+bytes = "1"

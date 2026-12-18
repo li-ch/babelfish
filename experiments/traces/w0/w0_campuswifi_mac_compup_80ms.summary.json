@@ -1,0 +1,14 @@
+{
+  "tick_ms": 80.0,
+  "total_ticks": 7500,
+  "received": 7500,
+  "lost": 0,
+  "loss_rate_pct": 0.0,
+  "max_loss_burst_ticks": 0,
+  "rtt_min_ms": 17.917,
+  "rtt_p50_ms": 386.052,
+  "rtt_p95_ms": 459.432,
+  "rtt_p99_ms": 503.533,
+  "rtt_p999_ms": 539.528,
+  "send_late_p99_ms": 0.262
+}
